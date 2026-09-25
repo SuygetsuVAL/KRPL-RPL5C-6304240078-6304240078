@@ -11,7 +11,7 @@ Repositori ini disusun sebagai dokumentasi portofolio praktikum mata kuliah **Ke
 | **Nama Anggota 1** | Wan Nur Habibi |
 | **NIM 1** | 6304240078 |
 | **Nama Anggota 2** | Muhammad Rezkiawan |
-| **NIM 2** | 6304240078 |
+| **NIM 2** | 6304240069 |
 | **Kelas** | RPL 5C |
 | **Program Studi** | D4 Rekayasa Perangkat Lunak |
 | **Institusi** | Politeknik Negeri Bengkalis |
@@ -44,8 +44,9 @@ Seluruh aktivitas pengujian, analisis celah, dan simulasi dalam praktikum ini tu
 ```text
 .
 ├── README.md               # Informasi kelompok, acuan lab, dan navigasi portofolio
-├── docs/                   # Dokumen laporan praktikum resmi dan panduan
-│   └── P1_RPL5C-6304240078-6304240078.pdf
+├── docs/                   # Dokumen materi dan jobsheet praktikum
+│   ├── Jobsheet-P1-Pengantar-Setup-Lab.docx
+│   └── P1-Pengantar-dan-Setup-Lab.pptx
 ├── evidence/               # Bukti tangkapan layar dan artefak praktikum per pertemuan
 │   └── p1/
 │       ├── 01_docker_version.png       # Bukti Docker Client & Server aktif
@@ -53,7 +54,8 @@ Seluruh aktivitas pengujian, analisis celah, dan simulasi dalam praktikum ini tu
 │       ├── 03_juice_shop_homepage.jpg  # Bukti beranda Juice Shop di localhost:3000
 │       ├── 04_terminal_logs.png        # Bukti log server container listening
 │       └── 05_network_devtools.png     # Bukti inspeksi tab Network DevTools
-└── reports/                # Laporan analisis teknis temuan celah keamanan / bug
+└── reports/                # Laporan resmi dan analisis teknis temuan celah keamanan
+    ├── P1_RPL5C-6304240078-6304240078.pdf
     └── laporan_kerentanan_juice_shop.md
 ```
 
