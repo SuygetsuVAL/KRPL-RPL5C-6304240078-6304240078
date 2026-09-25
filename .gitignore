@@ -1,0 +1,12 @@
+# Office temporary files
+~$*
+*.tmp
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Virtual environment & caches
+__pycache__/
+*.pyc
