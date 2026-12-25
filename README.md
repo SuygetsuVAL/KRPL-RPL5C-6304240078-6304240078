@@ -104,7 +104,9 @@ Seluruh aktivitas audit, analisis, dan simulasi dalam repositori ini tunduk pada
     ├── laporan_kerentanan_juice_shop.md
     ├── P2_RPL5C_6304240078_6304240069.pdf
     ├── P3_RPL5C_6304240078_6304240069.docx
-    └── P4_RPL5C_6304240078_6304240069.docx
+    ├── P4_RPL5C_6304240078_6304240069.docx
+    ├── UTS_RPL5C_6304240078.docx
+    └── UTS_RPL5C_6304240078.pdf
 ```
 
 ---
@@ -176,6 +178,17 @@ Seluruh aktivitas audit, analisis, dan simulasi dalam repositori ini tunduk pada
 ### 🔹 Pertemuan 5 — Injection & Keamanan Input (Materi & Modul)
 * **Materi:** `docs/Jobsheet-05-Injection.docx` & `docs/Pertemuan-05-Injection.pptx`.
 * **Fokus:** Analisis mendalam celah injeksi (SQL Injection, NoSQL Injection, Command Injection, XSS), pemisahan antara jalur instruksi dan jalur data, serta strategi pencegahan menggunakan *Parameterized Queries*, ORM, dan *Context-Aware Output Encoding*.
+
+---
+
+### 🔹 Ujian Tengah Semester (UTS) — Eksplorasi OWASP Juice Shop dan Pemetaan Permukaan Serangan
+* **Fokus Utama:** Konsolidasi menyeluruh hasil eksplorasi arsitektur tiga lapis OWASP Juice Shop v20.3.0 pada Docker lokal (`127.0.0.1:3000`), pemetaan rute antarmuka dan hak akses, pemeriksaan pasif (*read-only*) terhadap endpoint REST API, serta integrasi matriks temuan lintas Pertemuan 2 hingga Pertemuan 5 ke standar **OWASP Top 10:2025** dan **CWE**.
+* **Aktivitas & Temuan:**
+  * Verifikasi lingkungan kontainer Docker lokal (`bkimminich/juice-shop` v20.3.0) dan dokumentasi antarmuka utama (Katalog Produk, *About Us*, *Customer Feedback* dengan CAPTCHA aritmatika, *Score Board*, dan direktori terbuka `/ftp/`).
+  * Pemetaan 12 rute utama aplikasi beserta pemisahan akses publik dan terautentikasi.
+  * Pemindaian pasif (*HTTP GET*) pada 12 endpoint backend (termasuk `/rest/admin/application-configuration`, `/api-docs/`, `/ftp/`, dan `/metrics`) yang seluruhnya merespons `HTTP 200 OK` tanpa autentikasi.
+  * Integrasi 10 temuan keamanan (`R-01` s/d `R-09` dan `R-20`) lengkap dengan keterkaitan aset, klasifikasi OWASP Top 10:2025, CWE, skor risiko (3 Kritis, 3 Tinggi, 3 Sedang, 1 Rendah), status verifikasi, serta urutan prioritas mitigasi.
+* **Laporan Terkait:** `reports/UTS_RPL5C_6304240078.docx`, `reports/UTS_RPL5C_6304240078.pdf`
 
 ---
 
